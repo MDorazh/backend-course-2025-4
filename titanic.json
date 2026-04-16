@@ -1,0 +1,38 @@
+[
+  {
+    "Name": "Braund, Mr. Owen Harris",
+    "Age": 22,
+    "Ticket": "A/5 21171",
+    "Survived": 0
+  },
+  {
+    "Name": "Palsson, Master. Gosta Leonard",
+    "Age": 2,
+    "Ticket": "349909",
+    "Survived": 1
+  },
+  {
+    "Name": "Allen, Mr. William Henry",
+    "Age": 35,
+    "Ticket": "373450",
+    "Survived": 0
+  },
+  {
+    "Name": "Bonnell, Miss. Elizabeth",
+    "Age": 58,
+    "Ticket": "113783",
+    "Survived": 1
+  },
+  {
+    "Name": "Harris, Mr. John",
+    "Age": 40,
+    "Ticket": "244373",
+    "Survived": 0
+  },
+  {
+    "Name": "Peter, Mrs. Anna",
+    "Age": 28,
+    "Ticket": "345763",
+    "Survived": 1
+  }
+]
